@@ -26,7 +26,7 @@ export function createClient({ apiKey, baseUrl, http = globalThis.fetch }) {
     let response;
     try {
       response = await http(url, {
-        headers: { Accept: 'application/json', 'X-Api-Token': apiKey },
+        headers: { Accept: 'application/json', 'X-Api-Key': apiKey },
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
     } catch (error) {
